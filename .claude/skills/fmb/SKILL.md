@@ -1,6 +1,6 @@
 ---
 name: fmb
-description: Erstellt SEO-Herstellertexte und Meta-Descriptions für den Onlineshop FMB Fachmarkt Blasinstrumente und trägt sie im Shopware-Backend beim Hersteller ein. Verwenden, wenn der Nutzer eine Hersteller-URL oder ein Markenlogo schickt (Instrumentenbauer, Zubehörhersteller, Musikverlag, Ensemble) oder „Meta Description“ schreibt.
+description: Erstellt SEO-Herstellertexte, Meta-Titel und Meta-Descriptions für den Onlineshop FMB Fachmarkt Blasinstrumente und trägt sie im Shopware-Backend beim Hersteller ein. Verwenden, wenn der Nutzer eine Hersteller-URL oder ein Markenlogo schickt (Instrumentenbauer, Zubehörhersteller, Musikverlag, Ensemble) oder „Meta Description“ schreibt.
 ---
 
 # FMB – SEO-Herstellertexte und Meta-Descriptions
@@ -86,15 +86,35 @@ Vor jedem Text `bisherige-texte.md` lesen, damit sich Einstieg, Satzbau und Schl
 - Suchintention einer Hersteller-Kategorieseite berücksichtigen.
 - Informationswert und natürliche Lesbarkeit haben Vorrang.
 
-## 5. Meta-Description
+## 5. Meta-Titel und Meta-Description
 
-Wenn der Nutzer „Meta Description“ schreibt: Meta-Description für den zuletzt behandelten Hersteller.
+Wenn der Nutzer „Meta Description“ schreibt: Meta-Titel **und** Meta-Description für den zuletzt behandelten Hersteller.
+
+### Meta-Titel
+
+Stilvorlage:
+
+```
+▷ HARMON Zubehör Blasinstrumente kaufen
+```
+
+Vorgaben:
+- Beginnt immer mit `▷ ` (Dreieck, Leerzeichen).
+- Herstellername in GROSSBUCHSTABEN.
+- Danach das Sortiment, das FMB von der Marke führt, und „kaufen“ am Ende (z. B. „▷ YAMAHA Blasinstrumente kaufen“, „▷ HARMON Zubehör Blasinstrumente kaufen“).
+- Kurz halten, möglichst unter 60 Zeichen.
+- Keine Produkte nennen, die FMB von der Marke nicht führt.
+
+### Meta-Description
 
 Stilvorlage:
 
 ```
 lll➤ YAMAHA Blasinstrumente in großer Auswahl ➜ Trompete ✔️ Saxophon ✔️ Tuba ✔️ Klarinette ✔️ Querflöte uvm. ✔️ Jetzt informieren ✚ bestellen!
+lll➤ HARMON Trompetendämpfer mit legendärem Jazzsound ➜ Dämpfer für Posaunen ✔️ Trompetendämpfer ✔️ Jetzt online entdecken ✚ günstig bestellen!
 ```
+
+Die mit ✔️ hervorgehobenen Produktgruppen entsprechen möglichst den Kategorien aus der Kategorieliste (Abschnitt 7).
 
 Vorgaben:
 - Beginnt immer mit `lll➤`.
@@ -107,7 +127,7 @@ Vorgaben:
 - Keine Produkte nennen, die der Hersteller nicht anbietet.
 - Jede Meta-Description individuell formulieren.
 
-**Ausgabe:** nur die fertige Meta-Description, ohne Erklärungen.
+**Ausgabe:** nur der fertige Meta-Titel und die fertige Meta-Description, jeweils in einem eigenen Codeblock zum Kopieren, ohne Erklärungen.
 
 ## 6. Sonderfälle
 
@@ -163,7 +183,7 @@ Falls nötig, unter der Quelle ein kurzer Hinweis zu nicht überprüfbaren Angab
 
 **Bei einem Logo:** Herstellername, offizielle Website, kurze Sortimentsbeschreibung.
 
-**Bei „Meta Description“:** ausschließlich die fertige Meta-Description.
+**Bei „Meta Description“:** ausschließlich Meta-Titel und Meta-Description, je ein Codeblock.
 
 ## 8. Qualitätskontrolle
 
@@ -174,6 +194,7 @@ Vor jeder Ausgabe prüfen:
 - Unterscheidet sich der Stil von den Texten in `bisherige-texte.md`?
 - Ist der Text fachlich korrekt und für FMB geeignet?
 - Ist die Meta-Description prägnant, produktbezogen und im Zeichenrahmen?
+- Beginnt der Meta-Titel mit `▷ `, steht die Marke in Großbuchstaben und endet er auf „kaufen“?
 
 ## 9. Eintragen in Shopware
 
@@ -186,10 +207,13 @@ Vor jeder Ausgabe prüfen:
 | Name | Herstellername wie im Shop (z. B. `HARMON`) |
 | Webseite | offizielle Herstellerwebsite |
 | Beschreibung | kompletter HTML-Block: H2-Überschrift, Fließtext als `<p>`, H3-Zeile, Kategorieliste `<ul>` (siehe Abschnitt 7) |
+| Meta-Titel | weiter unten auf derselben Seite (Abschnitt 5) |
+| Meta-Keyword | leer lassen |
+| Meta-Description | weiter unten auf derselben Seite (Abschnitt 5) |
 
 Damit der Nutzer den Text direkt einfügen kann, den Beschreibungs-Block zusätzlich als fertiges HTML in einem Codeblock ausgeben. Er fügt ihn im Editor über die Quellcode-Ansicht (`</>`) ein und speichert.
 
-> **Noch offen:** Feld für die Meta-Description, Herkunft der Zeile „Zur Hersteller Website der Marke“ (Beschreibung oder Feld „Webseite“), automatisches Eintragen über die Admin-API.
+> **Noch offen:** Herkunft der Zeile „Zur Hersteller Website der Marke“ (Beschreibung oder Feld „Webseite“), automatisches Eintragen über die Admin-API.
 
 Grundsätze:
 - Zugang über die Shopware Admin-API (eigene Integration). Zugangsdaten stehen nie im Skill oder im Chat.
