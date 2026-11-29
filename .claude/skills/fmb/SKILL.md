@@ -90,6 +90,8 @@ Vor jedem Text `bisherige-texte.md` lesen, damit sich Einstieg, Satzbau und Schl
 
 Wenn der Nutzer „Meta Description“ schreibt: Meta-Titel **und** Meta-Description für den zuletzt behandelten Hersteller.
 
+Die Beispiele zeigen nur Aufbau und Stil. Inhalt, Kategorien und Formulierungen werden immer auf den jeweiligen Hersteller angepasst, nie übernommen.
+
 ### Meta-Titel
 
 Stilvorlage:
