@@ -3,6 +3,14 @@
 Verlauf, damit sich neue Texte in Einstieg, Satzbau und Schluss unterscheiden.
 Pro Hersteller ein Eintrag, neueste oben.
 
+## ICON (2026-11-29)
+- Typ: Zubehör (Blechbläsermundstücke, Linie von Buffet Crampon)
+- Einstieg über: Produktspanne/Modelle („Von der flachen 7E … bis zum … 24AW“)
+- Erster Satz: „Von der flachen 7E für das hohe Register bis zum tiefen Tubamundstück 24AW: ICON deckt die gängigen Größen für nahezu alle Blechblasinstrumente ab.“
+- Schlusssatz: „Klar beschriebene Kesseltiefen und Randformen erleichtern Schülern wie fortgeschrittenen Bläsern die Wahl des passenden Mundstücks.“
+- Meta-Titel: „▷ ICON Mundstücke für Blechblasinstrumente kaufen“
+- Meta-Description: „lll➤ ICON Blechbläsermundstücke von Buffet Crampon ➜ Trompete ✔️ Kornett ✔️ Flügelhorn ✔️ Posaune ✔️ Bariton ✔️ Tuba ✔️ Jetzt vergleichen ✚ online bestellen!“
+
 ## HWP PRODUCTS (2026-11-29)
 - Typ: Zubehör (Pflegemittel, Brass-Saver-Reinigungsbürsten)
 - Einstieg über: Problem/Funktion (Ablagerungen im Instrument)
