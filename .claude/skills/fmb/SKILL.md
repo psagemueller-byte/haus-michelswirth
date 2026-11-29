@@ -166,6 +166,8 @@ Quelle: <Link zur offiziellen Herstellerwebsite>
 2. **Kategorieliste:** eine Aufzählung (`<ul>`) mit einem Eintrag je Kategorie, die im FMB-Shop beim Hersteller im Filter „Kategorie“ erscheint. Jeder Eintrag beginnt mit dem Herstellernamen in GROSSBUCHSTABEN. Der Kategoriename wird so ergänzt, dass er für sich verständlich ist (Filter „für Posaunen“ → „HARMON Dämpfer für Posaunen“, Filter „Trompetendämpfer“ → „HARMON Trompetendämpfer“). Keine Kategorien erfinden: Kennst du die Filterkategorien nicht, beim Nutzer nachfragen oder im Shopware-Backend nachsehen.
 
    **Linkziel jeder Kategorie:** Auf https://www.fmb-direkt.de/ in der passenden Oberkategorie der Hauptnavigation (Metallblasinstrumente, Holzblasinstrumente, Jagdhörner, B-Ware, Zubehör, Percussion, Noten) die zugehörige Unterkategorie aufrufen, dort den Hersteller auswählen und die URL dieser Seite verlinken. Beispiel: „HARMON Trompetendämpfer“ → Zubehör → Trompetendämpfer → Hersteller HARMON. Keine URLs raten: Lässt sich die Seite nicht aufrufen, `href` leer lassen und den Nutzer darauf hinweisen.
+
+   **URL-Format:** `https://www.fmb-direkt.de/<kategorie>/?manufacturer=<Hersteller-ID>&p=1&order=productnumber`. Die Hersteller-ID steht auf der Kategorieseite im Herstellerfilter als `value` der Checkbox mit `data-label="<HERSTELLERNAME>"`. Beispiel HARMON: `https://www.fmb-direkt.de/trompetendaempfer/?manufacturer=019c241c1a2271c9a2de7f8597e625fe&p=1&order=productnumber`. Links mit `target="_self" rel="noreferrer noopener"`. Kategorien und Produkte stehen auf der Herstellerseite `https://www.fmb-direkt.de/<hersteller>/` (Filter „Kategorie“, Produktnamen).
 3. **Herstellerlink:** „**Zur Hersteller Website der Marke:**“ (fett), dahinter der Herstellername in GROSSBUCHSTABEN, verlinkt auf die **offizielle Website des Herstellers selbst**, nie auf FMB, einen Händler oder Vertrieb.
 
 Beispiel HARMON:
@@ -222,7 +224,7 @@ Vor jeder Ausgabe prüfen:
 
 Name und Datei bleiben unverändert. Findet sich keine passende Datei, den Nutzer darauf hinweisen statt ein anderes Bild zu bearbeiten.
 
-Damit der Nutzer den Text direkt einfügen kann, den Beschreibungs-Block zusätzlich als fertiges HTML in einem Codeblock ausgeben. Er fügt ihn im Editor über die Quellcode-Ansicht (`</>`) ein und speichert.
+Damit der Nutzer den Text direkt einfügen kann, den Beschreibungs-Block zusätzlich als fertiges HTML in einem Codeblock ausgeben. Aufbau wie im Shop: `<h2>…</h2><p>…</p><h3>…</h3><ul>…</ul><p><strong>Zur Hersteller Website der Marke: </strong><a …>…</a></p>`, Markenname im Fließtext bei der ersten Nennung in `<b>`. Er fügt ihn im Editor über die Quellcode-Ansicht (`</>`) ein und speichert.
 
 > **Noch offen:** automatisches Eintragen über die Admin-API.
 
