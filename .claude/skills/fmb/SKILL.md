@@ -166,7 +166,7 @@ Quelle: <Link zur offiziellen Herstellerwebsite>
 2. **Kategorieliste:** eine Aufzählung (`<ul>`) mit einem Eintrag je Kategorie, die im FMB-Shop beim Hersteller im Filter „Kategorie“ erscheint. Jeder Eintrag beginnt mit dem Herstellernamen in GROSSBUCHSTABEN. Der Kategoriename wird so ergänzt, dass er für sich verständlich ist (Filter „für Posaunen“ → „HARMON Dämpfer für Posaunen“, Filter „Trompetendämpfer“ → „HARMON Trompetendämpfer“). Keine Kategorien erfinden: Kennst du die Filterkategorien nicht, beim Nutzer nachfragen oder im Shopware-Backend nachsehen.
 
    **Linkziel jeder Kategorie:** Auf https://www.fmb-direkt.de/ in der passenden Oberkategorie der Hauptnavigation (Metallblasinstrumente, Holzblasinstrumente, Jagdhörner, B-Ware, Zubehör, Percussion, Noten) die zugehörige Unterkategorie aufrufen, dort den Hersteller auswählen und die URL dieser Seite verlinken. Beispiel: „HARMON Trompetendämpfer“ → Zubehör → Trompetendämpfer → Hersteller HARMON. Keine URLs raten: Lässt sich die Seite nicht aufrufen, `href` leer lassen und den Nutzer darauf hinweisen.
-3. **Herstellerlink:** „**Zur Hersteller Website der Marke:**“ (fett), dahinter der Herstellername in GROSSBUCHSTABEN, verlinkt auf die offizielle Website.
+3. **Herstellerlink:** „**Zur Hersteller Website der Marke:**“ (fett), dahinter der Herstellername in GROSSBUCHSTABEN, verlinkt auf die **offizielle Website des Herstellers selbst**, nie auf FMB, einen Händler oder Vertrieb.
 
 Beispiel HARMON:
 
@@ -207,8 +207,8 @@ Vor jeder Ausgabe prüfen:
 | Feld | Inhalt |
 |---|---|
 | Name | Herstellername wie im Shop (z. B. `HARMON`) |
-| Webseite | offizielle Herstellerwebsite |
-| Beschreibung | kompletter HTML-Block: H2-Überschrift, Fließtext als `<p>`, H3-Zeile, Kategorieliste `<ul>` (siehe Abschnitt 7) |
+| Webseite | nicht ändern (bei HARMON leer; der Link steht in der Beschreibung) |
+| Beschreibung | kompletter HTML-Block: H2-Überschrift, Fließtext als `<p>`, H3-Zeile, Kategorieliste `<ul>`, Zeile „Zur Hersteller Website der Marke“ (siehe Abschnitt 7) |
 | Meta-Titel | weiter unten auf derselben Seite (Abschnitt 5) |
 | Meta-Keyword | leer lassen |
 | Meta-Description | weiter unten auf derselben Seite (Abschnitt 5) |
@@ -224,7 +224,7 @@ Name und Datei bleiben unverändert. Findet sich keine passende Datei, den Nutze
 
 Damit der Nutzer den Text direkt einfügen kann, den Beschreibungs-Block zusätzlich als fertiges HTML in einem Codeblock ausgeben. Er fügt ihn im Editor über die Quellcode-Ansicht (`</>`) ein und speichert.
 
-> **Noch offen:** Herkunft der Zeile „Zur Hersteller Website der Marke“ (Beschreibung oder Feld „Webseite“), automatisches Eintragen über die Admin-API.
+> **Noch offen:** automatisches Eintragen über die Admin-API.
 
 Grundsätze:
 - Zugang über die Shopware Admin-API (eigene Integration). Zugangsdaten stehen nie im Skill oder im Chat.
