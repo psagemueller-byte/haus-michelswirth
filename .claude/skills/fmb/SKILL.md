@@ -213,6 +213,15 @@ Vor jeder Ausgabe prüfen:
 | Meta-Keyword | leer lassen |
 | Meta-Description | weiter unten auf derselben Seite (Abschnitt 5) |
 
+**Logo (Medien):** Über die Suche oben (Modus „Medien“) oder Inhalte → Medien nach `<herstellername>.png` suchen (Dateiname klein, z. B. `harmon.png`), Bild anklicken und rechts unter „Metadaten“ eintragen:
+
+| Feld | Inhalt |
+|---|---|
+| Alt-Text | `Logo HERSTELLERNAME` (z. B. `Logo HARMON`) |
+| Titel | `HERSTELLERNAME` (z. B. `HARMON`), falls leer |
+
+Name und Datei bleiben unverändert. Findet sich keine passende Datei, den Nutzer darauf hinweisen statt ein anderes Bild zu bearbeiten.
+
 Damit der Nutzer den Text direkt einfügen kann, den Beschreibungs-Block zusätzlich als fertiges HTML in einem Codeblock ausgeben. Er fügt ihn im Editor über die Quellcode-Ansicht (`</>`) ein und speichert.
 
 > **Noch offen:** Herkunft der Zeile „Zur Hersteller Website der Marke“ (Beschreibung oder Feld „Webseite“), automatisches Eintragen über die Admin-API.
