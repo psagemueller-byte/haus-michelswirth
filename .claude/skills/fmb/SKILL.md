@@ -164,6 +164,7 @@ Quelle: <Link zur offiziellen Herstellerwebsite>
 1. **H3-Zeile:** „Wir bieten folgende HERSTELLERNAME … in unserem Onlineshop an:“. Herstellername in GROSSBUCHSTABEN. Der Sortimentsbegriff richtet sich nach dem, was FMB von der Marke führt:
    - Instrumente und Zubehör → „Instrumente und Zubehörartikel“ (z. B. YAMAHA)
    - nur Zubehör → „Zubehörartikel“ (z. B. HARMON)
+   - nur Instrumente → „Instrumente“ (z. B. J.VOIGT)
 2. **Kategorieliste:** eine Aufzählung (`<ul>`) mit einem Eintrag je Kategorie, die im FMB-Shop beim Hersteller im Filter „Kategorie“ erscheint. Jeder Eintrag beginnt mit dem Herstellernamen in GROSSBUCHSTABEN. Der Kategoriename wird so ergänzt, dass er für sich verständlich ist (Filter „für Posaunen“ → „HARMON Dämpfer für Posaunen“, Filter „Trompetendämpfer“ → „HARMON Trompetendämpfer“). Keine Kategorien erfinden: Kennst du die Filterkategorien nicht, beim Nutzer nachfragen oder im Shopware-Backend nachsehen.
 
    **Linkziel jeder Kategorie:** Auf https://www.fmb-direkt.de/ in der passenden Oberkategorie der Hauptnavigation (Metallblasinstrumente, Holzblasinstrumente, Jagdhörner, B-Ware, Zubehör, Percussion, Noten) die zugehörige Unterkategorie aufrufen, dort den Hersteller auswählen und die URL dieser Seite verlinken. Beispiel: „HARMON Trompetendämpfer“ → Zubehör → Trompetendämpfer → Hersteller HARMON. Keine URLs raten: Lässt sich die Seite nicht aufrufen, `href` leer lassen und den Nutzer darauf hinweisen.

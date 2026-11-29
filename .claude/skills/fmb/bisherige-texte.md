@@ -3,6 +3,22 @@
 Verlauf, damit sich neue Texte in Einstieg, Satzbau und Schluss unterscheiden.
 Pro Hersteller ein Eintrag, neueste oben.
 
+## JAZZLAB (2026-11-29)
+- Typ: Zubehör (Tragesysteme saXholder, ClarinetHolder, FagottHolder)
+- Einstieg über: Problem des Spielers (Gewicht im Nacken)
+- Erster Satz: „Wer stundenlang Saxophon, Klarinette oder Fagott spielt, spürt das Gewicht des Instruments oft im Nacken.“
+- Schlusssatz: „Für Spieler über 190 cm gibt es XL-Ausführungen.“
+- Meta-Titel: „▷ JAZZLAB Tragesysteme für Holzblasinstrumente kaufen“
+- Meta-Description: „lll➤ JAZZLAB Tragesysteme ➜ Saxophon ✔️ Klarinette ✔️ Sopransaxophon ✔️ Oboe ✔️ Fagott ✔️ Bassklarinette ✔️ XL-Größen ✔️ Jetzt entlasten ✚ bestellen!“
+
+## J.VOIGT (2026-11-29)
+- Typ: Instrumentenhersteller (FMB führt 2 Bassposaunen)
+- Einstieg über: Person/Gründer („Jürgen Voigt spielt seit Kindesbeinen Posaune …“)
+- Erster Satz: „Jürgen Voigt spielt seit Kindesbeinen Posaune – 1988 gründete der Instrumentenbaumeister in Markneukirchen seine eigene Meisterwerkstatt.“
+- Schlusssatz: „Auszeichnungen wie der Deutsche Musikinstrumentenpreis unterstreichen den Anspruch der Werkstatt.“
+- Meta-Titel: „▷ J.VOIGT Bassposaunen kaufen“
+- Meta-Description: „lll➤ J.VOIGT Bassposaunen aus deutscher Meisterwerkstatt ➜ JV-163-G ✔️ JV-160-G Ambition ✔️ B/F/Ges/Des ✔️ Goldmessing-Schall ✔️ Jetzt entdecken ✚ bestellen!“
+
 ## ICON (2026-11-29)
 - Typ: Zubehör (Blechbläsermundstücke, Linie von Buffet Crampon)
 - Einstieg über: Produktspanne/Modelle („Von der flachen 7E … bis zum … 24AW“)
