@@ -28,6 +28,7 @@ Vor jedem Text `bisherige-texte.md` lesen, damit sich Einstieg, Satzbau und Schl
 - Besondere Produkte, Modellreihen, Materialien und Fertigungstechniken identifizieren.
 - Zielgruppen und musikalische Einsatzbereiche berücksichtigen.
 - Ist die übergebene URL ein Händler, Vertrieb oder Shop, die **Originalherstellerseite** suchen und von dort recherchieren.
+- **FMB-Artikel lesen:** Auf der FMB-Herstellerseite alle gelisteten Artikel und deren Beschreibungen öffnen. Produktart (z. B. Wischer vs. Bürste, Öl vs. Fett), Instrumente und Varianten im Text müssen mit diesen Artikeltexten übereinstimmen. Weicht die Herstellerbezeichnung ab, gilt die Bezeichnung der FMB-Artikel.
 
 **Bei einem Logo:**
 - Marke anhand des Logos identifizieren.
@@ -198,6 +199,9 @@ Vor jeder Ausgabe prüfen:
 - Unterscheidet sich der Stil von den Texten in `bisherige-texte.md`?
 - Ist der Text fachlich korrekt und für FMB geeignet?
 - Ist die Meta-Description prägnant, produktbezogen und im Zeichenrahmen?
+- Stimmt die Produktart in H2, Fließtext und Meta-Description mit den Texten der FMB-Artikel überein?
+- Sind alle Instrumente/Varianten genannt, für die es FMB-Artikel gibt? „uvm.“ nur, wenn es mehr Artikel gibt als genannt.
+- Meta-Description höchstens 160 Zeichen, Meta-Titel höchstens 60 Zeichen.
 - Beginnt der Meta-Titel mit `▷ `, steht die Marke in Großbuchstaben und endet er auf „kaufen“?
 
 ## 9. Eintragen in Shopware
@@ -253,6 +257,12 @@ Bitte trage im Shopware-Backend von fmb-direkt.de folgende Daten beim Hersteller
 
 4. Feld „Meta-Description“ vollständig ersetzen durch:
 <META-DESCRIPTION>
+
+4b. Vor dem Speichern: Öffne den Kategorie-Link (bzw. alle Kategorie-Links) aus der Beschreibung im Shop und prüfe die Texte gegen die tatsächlich gelisteten Artikel dieses Herstellers:
+   - Produktart: Stimmt die Bezeichnung in H2, Fließtext und Meta-Description mit den Artikeltexten überein (z. B. Wischer vs. Bürste, Öl vs. Fett)?
+   - Vollständigkeit: Sind alle Instrumente/Varianten genannt, für die es Artikel gibt? „uvm.“ nur, wenn es mehr Artikel gibt als genannt.
+   - Länge: Meta-Description höchstens 160 Zeichen, Meta-Titel höchstens 60.
+   Wenn etwas nicht passt: nichts speichern, Abweichung melden und einen korrigierten Vorschlag machen.
 
 5. Die Felder „Name“, „Webseite“ und „Meta-Keyword“ nicht ändern. Dann oben rechts auf „Speichern“ klicken und prüfen, dass das Speichern erfolgreich war.
 

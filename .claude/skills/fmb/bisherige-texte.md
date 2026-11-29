@@ -12,12 +12,12 @@ Pro Hersteller ein Eintrag, neueste oben.
 - Meta-Description: „lll➤ ICON Blechbläsermundstücke von Buffet Crampon ➜ Trompete ✔️ Kornett ✔️ Flügelhorn ✔️ Posaune ✔️ Bariton ✔️ Tuba ✔️ Jetzt vergleichen ✚ online bestellen!“
 
 ## HWP PRODUCTS (2026-11-29)
-- Typ: Zubehör (Pflegemittel, Brass-Saver-Reinigungsbürsten)
+- Typ: Zubehör (Pflegemittel, Brass-Saver-Mikrofaserwischer; korrigiert: zuerst fälschlich „Bürsten“)
 - Einstieg über: Problem/Funktion (Ablagerungen im Instrument)
 - Erster Satz: „Kondenswasser, Speichel und Mineralablagerungen setzen sich im Inneren jedes Blechblasinstruments fest.“
-- Schlusssatz: „Brass-Saver-Sets gibt es passend für Trompete, Flügelhorn, Posaune, Waldhorn, Euphonium und Tuba – eine schonende Alternative zur klassischen Reinigungsspirale.“
+- Schlusssatz: „Brass-Saver-Sets gibt es passend für Trompete, Flügelhorn, Posaune, Waldhorn, Euphonium bzw. Bariton und Tuba.“
 - Meta-Titel: „▷ HWP PRODUCTS Pflegemittel Blechblasinstrumente kaufen“
-- Meta-Description: „lll➤ HWP PRODUCTS Brass-Saver Reinigungsbürsten ohne Metall ➜ Trompete ✔️ Posaune ✔️ Waldhorn ✔️ Tuba ✔️ Euphonium uvm. ✔️ Jetzt entdecken ✚ sicher bestellen!“
+- Meta-Description: „lll➤ HWP PRODUCTS Brass-Saver Mikrofaserwischer ➜ Trompete ✔️ Flügelhorn ✔️ Posaune ✔️ Waldhorn ✔️ Euphonium ✔️ Tuba ✔️ Jetzt entdecken ✚ bestellen!“
 
 ## HERBERT WURLITZER (2026-11-29)
 - Typ: Instrumentenhersteller (Klarinetten); FMB führt nur Zubehör (Klarinettenmundstücke)
