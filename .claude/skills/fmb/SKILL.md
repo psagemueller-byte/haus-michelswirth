@@ -177,7 +177,19 @@ Vor jeder Ausgabe prüfen:
 
 ## 9. Eintragen in Shopware
 
-> **Noch offen.** Shopware-Version, Shop-Domain, Zielfelder (z. B. Hersteller-Beschreibung, Meta-Titel, Meta-Description), Sprachen und Verkaufskanäle werden noch festgelegt.
+**System:** Shopware 6.7.14.2, Administration unter `https://fmb-direkt.de/admin`, Theme Coolbax, Verkaufskanal „FMB Direkt“, Sprache Deutsch.
+
+**Ort:** Kataloge → Hersteller → Hersteller öffnen (Detailseite `#/sw/manufacturer/detail/<ID>`), Bereich „Herstellerinformationen“.
+
+| Feld | Inhalt |
+|---|---|
+| Name | Herstellername wie im Shop (z. B. `HARMON`) |
+| Webseite | offizielle Herstellerwebsite |
+| Beschreibung | kompletter HTML-Block: H2-Überschrift, Fließtext als `<p>`, H3-Zeile, Kategorieliste `<ul>` (siehe Abschnitt 7) |
+
+Damit der Nutzer den Text direkt einfügen kann, den Beschreibungs-Block zusätzlich als fertiges HTML in einem Codeblock ausgeben. Er fügt ihn im Editor über die Quellcode-Ansicht (`</>`) ein und speichert.
+
+> **Noch offen:** Feld für die Meta-Description, Herkunft der Zeile „Zur Hersteller Website der Marke“ (Beschreibung oder Feld „Webseite“), automatisches Eintragen über die Admin-API.
 
 Grundsätze:
 - Zugang über die Shopware Admin-API (eigene Integration). Zugangsdaten stehen nie im Skill oder im Chat.
