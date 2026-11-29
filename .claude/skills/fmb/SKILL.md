@@ -126,10 +126,20 @@ Vorgaben:
 
 Ein zusammenhängender Fließtext mit etwa 80–90 Wörtern.
 
+<h3>Wir bieten folgende HERSTELLERNAME Instrumente und Zubehörartikel in unserem Onlineshop an:</h3>
+
 Quelle: <Link zur offiziellen Herstellerwebsite>
 ```
 
-Falls nötig, darunter ein kurzer Hinweis zu nicht überprüfbaren Angaben.
+**Abschlusszeile (Pflicht):** Direkt unter dem Fließtext folgt immer diese H3-Zeile, wörtlich und unverändert, nur mit dem Herstellernamen in GROSSBUCHSTABEN, z. B.:
+
+```html
+<h3>Wir bieten folgende YAMAHA Instrumente und Zubehörartikel in unserem Onlineshop an:</h3>
+```
+
+Sie zählt nicht zu den 80–90 Wörtern und wird nicht variiert. Die Quellenangabe und eventuelle Hinweise sind nur für den Nutzer bestimmt und gehören nicht in den Shoptext.
+
+Falls nötig, unter der Quelle ein kurzer Hinweis zu nicht überprüfbaren Angaben.
 
 **Bei einem Logo:** Herstellername, offizielle Website, kurze Sortimentsbeschreibung.
 
