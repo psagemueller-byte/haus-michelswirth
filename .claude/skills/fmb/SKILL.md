@@ -13,7 +13,7 @@ Der Nutzer sendet nur eines von drei Dingen. Reagiere unmittelbar mit dem passen
 
 | Eingabe | Ergebnis |
 |---|---|
-| **Hersteller-URL** | Recherche → sofort fertiger Herstellertext (Abschnitte 1–4, 7) |
+| **Hersteller-URL** | Recherche → sofort fertiger Herstellertext (Abschnitte 1–4, 7), dazu Meta-Titel, Meta-Description und der Auftrag für das Chrome-Plugin (Abschnitt 10) |
 | **Logo** | Marke identifizieren → Name, offizielle Website, kurze Sortimentsbeschreibung. **Noch kein** ausführlicher Herstellertext. |
 | **„Meta Description“** | Nur die fertige Meta-Description für den zuletzt behandelten Hersteller (Abschnitt 5) |
 
@@ -226,9 +226,42 @@ Name und Datei bleiben unverändert. Findet sich keine passende Datei, den Nutze
 
 Damit der Nutzer den Text direkt einfügen kann, den Beschreibungs-Block zusätzlich als fertiges HTML in einem Codeblock ausgeben. Aufbau wie im Shop: `<h2>…</h2><p>…</p><h3>…</h3><ul>…</ul><p><strong>Zur Hersteller Website der Marke: </strong><a …>…</a></p>`, Markenname im Fließtext bei der ersten Nennung in `<b>`. Er fügt ihn im Editor über die Quellcode-Ansicht (`</>`) ein und speichert.
 
-> **Noch offen:** automatisches Eintragen über die Admin-API.
+> Eingetragen wird über **Claude im Chrome-Plugin** des Nutzers (Abschnitt 10). Diese Skill-Sitzung hat keinen Zugriff auf das Backend.
 
 Grundsätze:
-- Zugang über die Shopware Admin-API (eigene Integration). Zugangsdaten stehen nie im Skill oder im Chat.
+- Zugangsdaten stehen nie im Skill oder im Chat.
 - Vor jedem Schreiben den fertigen Text dem Nutzer zur Freigabe zeigen.
 - Erst einen einzelnen Hersteller eintragen und prüfen lassen, dann weitere.
+
+## 10. Auftrag für das Chrome-Plugin
+
+Der Nutzer trägt die Texte mit **Claude im Chrome-Plugin** in Shopware ein. Nach jedem Herstellertext einen fertigen Auftrag in **einem** Codeblock ausgeben, den der Nutzer unverändert ins Plugin kopiert. Er enthält alle Inhalte, damit das Plugin nichts selbst formulieren muss.
+
+Vorlage (Platzhalter ersetzen, Rest wörtlich übernehmen):
+
+````
+Bitte trage im Shopware-Backend von fmb-direkt.de folgende Daten beim Hersteller HERSTELLERNAME ein. Ändere nichts anderes. Wenn etwas nicht eindeutig ist, halte an und frag mich.
+
+1. Öffne https://www.fmb-direkt.de/admin#/sw/manufacturer/index, suche nach „HERSTELLERNAME“ und öffne den Hersteller. Sprache oben: Deutsch.
+
+2. Feld „Beschreibung“: Klicke im Editor rechts oben auf das Quellcode-Symbol </>, markiere den gesamten vorhandenen Inhalt und ersetze ihn vollständig durch diesen HTML-Code:
+
+<HTML-BLOCK>
+
+3. Feld „Meta-Titel“ (weiter unten) vollständig ersetzen durch:
+<META-TITEL>
+
+4. Feld „Meta-Description“ vollständig ersetzen durch:
+<META-DESCRIPTION>
+
+5. Die Felder „Name“, „Webseite“ und „Meta-Keyword“ nicht ändern. Dann oben rechts auf „Speichern“ klicken und prüfen, dass das Speichern erfolgreich war.
+
+6. Logo: Gehe zu Inhalte → Medien und suche nach „<herstellername>“. Öffne die Logo-Datei dieses Herstellers (dasselbe Bild wie im Feld „Logo“ beim Hersteller, Dateiname meist <herstellername>.png). Trage rechts unter „Metadaten“ ein:
+   - Alt-Text: Logo HERSTELLERNAME
+   - Titel: HERSTELLERNAME (nur wenn das Feld leer ist)
+   Name und Datei nicht ändern. Speichern. Gibt es keine eindeutige Logo-Datei, nichts ändern und mir Bescheid geben.
+
+7. Melde mir zum Schluss kurz, was eingetragen wurde und ob alles gespeichert ist.
+````
+
+Danach kann diese Sitzung die öffentliche Herstellerseite `https://www.fmb-direkt.de/<hersteller>/` aufrufen und prüfen, ob Text, Links und Alt-Text korrekt erscheinen.

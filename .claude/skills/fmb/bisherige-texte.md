@@ -8,7 +8,8 @@ Pro Hersteller ein Eintrag, neueste oben.
 - Einstieg über: Innovation (Reform-Boehm-System von Fritz Wurlitzer)
 - Erster Satz: „Ein Instrument mit französischer Griffweise und dem Klang einer deutschen Klarinette: Mit dem Reform-Boehm-System schrieb Fritz Wurlitzer Klarinettengeschichte.“
 - Schlusssatz: „… entstehen Mundstücke für Bassetthorn und Bassklarinette – wie die Instrumente selbst weitgehend in Handarbeit.“
-- Meta-Description: noch nicht erstellt
+- Meta-Titel: „▷ HERBERT WURLITZER Klarinettenmundstücke kaufen“
+- Meta-Description: „lll➤ HERBERT WURLITZER Klarinettenmundstücke aus der Manufaktur ➜ B-Klarinette ✔️ Es-Klarinette ✔️ Deutsches System ✔️ Jetzt entdecken ✚ bestellen!“
 
 ## HARMON (vor Einführung des Skills, von FMB)
 - Typ: Zubehör (Dämpfer)
