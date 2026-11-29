@@ -126,18 +126,36 @@ Vorgaben:
 
 Ein zusammenhängender Fließtext mit etwa 80–90 Wörtern.
 
-<h3>Wir bieten folgende HERSTELLERNAME Instrumente und Zubehörartikel in unserem Onlineshop an:</h3>
+<h3>Wir bieten folgende HERSTELLERNAME <Sortimentsbegriff> in unserem Onlineshop an:</h3>
+<ul>
+  <li><a href="…">HERSTELLERNAME <Kategorie 1></a></li>
+  <li><a href="…">HERSTELLERNAME <Kategorie 2></a></li>
+</ul>
+<p><strong>Zur Hersteller Website der Marke:</strong> <a href="<offizielle Website>">HERSTELLERNAME</a></p>
 
 Quelle: <Link zur offiziellen Herstellerwebsite>
 ```
 
-**Abschlusszeile (Pflicht):** Direkt unter dem Fließtext folgt immer diese H3-Zeile, wörtlich und unverändert, nur mit dem Herstellernamen in GROSSBUCHSTABEN, z. B.:
+**Abschlussblock (Pflicht)** direkt unter dem Fließtext. Er zählt nicht zu den 80–90 Wörtern.
+
+1. **H3-Zeile:** „Wir bieten folgende HERSTELLERNAME … in unserem Onlineshop an:“. Herstellername in GROSSBUCHSTABEN. Der Sortimentsbegriff richtet sich nach dem, was FMB von der Marke führt:
+   - Instrumente und Zubehör → „Instrumente und Zubehörartikel“ (z. B. YAMAHA)
+   - nur Zubehör → „Zubehörartikel“ (z. B. HARMON)
+2. **Kategorieliste:** eine Aufzählung (`<ul>`) mit einem Eintrag je Kategorie, die im FMB-Shop beim Hersteller im Filter „Kategorie“ erscheint. Jeder Eintrag beginnt mit dem Herstellernamen in GROSSBUCHSTABEN. Der Kategoriename wird so ergänzt, dass er für sich verständlich ist (Filter „für Posaunen“ → „HARMON Dämpfer für Posaunen“, Filter „Trompetendämpfer“ → „HARMON Trompetendämpfer“). Keine Kategorien erfinden: Kennst du die Filterkategorien nicht, beim Nutzer nachfragen oder im Shopware-Backend nachsehen.
+3. **Herstellerlink:** „**Zur Hersteller Website der Marke:**“ (fett), dahinter der Herstellername in GROSSBUCHSTABEN, verlinkt auf die offizielle Website.
+
+Beispiel HARMON:
 
 ```html
-<h3>Wir bieten folgende YAMAHA Instrumente und Zubehörartikel in unserem Onlineshop an:</h3>
+<h3>Wir bieten folgende HARMON Zubehörartikel in unserem Onlineshop an:</h3>
+<ul>
+  <li><a href="…">HARMON Dämpfer für Posaunen</a></li>
+  <li><a href="…">HARMON Trompetendämpfer</a></li>
+</ul>
+<p><strong>Zur Hersteller Website der Marke:</strong> <a href="https://…">HARMON</a></p>
 ```
 
-Sie zählt nicht zu den 80–90 Wörtern und wird nicht variiert. Die Quellenangabe und eventuelle Hinweise sind nur für den Nutzer bestimmt und gehören nicht in den Shoptext.
+Die Quellenangabe und eventuelle Hinweise sind nur für den Nutzer bestimmt und gehören nicht in den Shoptext.
 
 Falls nötig, unter der Quelle ein kurzer Hinweis zu nicht überprüfbaren Angaben.
 
