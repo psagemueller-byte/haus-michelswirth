@@ -3,6 +3,14 @@
 Verlauf, damit sich neue Texte in Einstieg, Satzbau und Schluss unterscheiden.
 Pro Hersteller ein Eintrag, neueste oben.
 
+## HWP PRODUCTS (2026-11-29)
+- Typ: Zubehör (Pflegemittel, Brass-Saver-Reinigungsbürsten)
+- Einstieg über: Problem/Funktion (Ablagerungen im Instrument)
+- Erster Satz: „Kondenswasser, Speichel und Mineralablagerungen setzen sich im Inneren jedes Blechblasinstruments fest.“
+- Schlusssatz: „Brass-Saver-Sets gibt es passend für Trompete, Flügelhorn, Posaune, Waldhorn, Euphonium und Tuba – eine schonende Alternative zur klassischen Reinigungsspirale.“
+- Meta-Titel: „▷ HWP PRODUCTS Pflegemittel Blechblasinstrumente kaufen“
+- Meta-Description: „lll➤ HWP PRODUCTS Brass-Saver Reinigungsbürsten ohne Metall ➜ Trompete ✔️ Posaune ✔️ Waldhorn ✔️ Tuba ✔️ Euphonium uvm. ✔️ Jetzt entdecken ✚ sicher bestellen!“
+
 ## HERBERT WURLITZER (2026-11-29)
 - Typ: Instrumentenhersteller (Klarinetten); FMB führt nur Zubehör (Klarinettenmundstücke)
 - Einstieg über: Innovation (Reform-Boehm-System von Fritz Wurlitzer)
