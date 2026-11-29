@@ -165,12 +165,13 @@ Quelle: <Link zur offiziellen Herstellerwebsite>
    - Instrumente und Zubehör → „Instrumente und Zubehörartikel“ (z. B. YAMAHA)
    - nur Zubehör → „Zubehörartikel“ (z. B. HARMON)
    - nur Instrumente → „Instrumente“ (z. B. J.VOIGT)
-2. **Kategorieliste:** eine Aufzählung (`<ul>`) mit einem Eintrag je Kategorie, die im FMB-Shop beim Hersteller im Filter „Kategorie“ erscheint. Jeder Eintrag beginnt mit dem Herstellernamen in GROSSBUCHSTABEN. Der Kategoriename wird so ergänzt, dass er für sich verständlich ist (Filter „für Posaunen“ → „HARMON Dämpfer für Posaunen“, Filter „Trompetendämpfer“ → „HARMON Trompetendämpfer“). Keine Kategorien erfinden: Kennst du die Filterkategorien nicht, beim Nutzer nachfragen oder im Shopware-Backend nachsehen.
+   - Noten (Musikverlag) → „Noten“ (z. B. JOHANN ANDRÉ)
+2. **Kategorieliste:** eine Aufzählung (`<ul>`) mit einem Eintrag je Kategorie, die im FMB-Shop beim Hersteller im Filter „Kategorie“ erscheint. Jeder Eintrag beginnt mit dem Herstellernamen in GROSSBUCHSTABEN. Der Kategoriename wird so ergänzt, dass er für sich verständlich ist (Filter „für Posaunen“ → „HARMON Dämpfer für Posaunen“, Filter „Trompetendämpfer“ → „HARMON Trompetendämpfer“). Keine Kategorien erfinden: Kennst du die Filterkategorien nicht, beim Nutzer nachfragen oder im Shopware-Backend nachsehen. **B-Ware** ist nie eine Kategorie: weder in der Liste noch im Text, Meta-Titel oder Meta-Description nennen; B-Ware-Artikel bei der Recherche ignorieren.
 
    **Linkziel jeder Kategorie:** Auf https://www.fmb-direkt.de/ in der passenden Oberkategorie der Hauptnavigation (Metallblasinstrumente, Holzblasinstrumente, Jagdhörner, B-Ware, Zubehör, Percussion, Noten) die zugehörige Unterkategorie aufrufen, dort den Hersteller auswählen und die URL dieser Seite verlinken. Beispiel: „HARMON Trompetendämpfer“ → Zubehör → Trompetendämpfer → Hersteller HARMON. Keine URLs raten: Lässt sich die Seite nicht aufrufen, `href` leer lassen und den Nutzer darauf hinweisen.
 
    **URL-Format:** `https://www.fmb-direkt.de/<kategorie>/?manufacturer=<Hersteller-ID>&p=1&order=productnumber`. Die Hersteller-ID steht auf der Kategorieseite im Herstellerfilter als `value` der Checkbox mit `data-label="<HERSTELLERNAME>"`. Beispiel HARMON: `https://www.fmb-direkt.de/trompetendaempfer/?manufacturer=019c241c1a2271c9a2de7f8597e625fe&p=1&order=productnumber`. Links mit `target="_self" rel="noreferrer noopener"`. Kategorien und Produkte stehen auf der Herstellerseite `https://www.fmb-direkt.de/<hersteller>/` (Filter „Kategorie“, Produktnamen).
-3. **Herstellerlink:** „**Zur Hersteller Website der Marke:**“ (fett), dahinter der Herstellername in GROSSBUCHSTABEN, verlinkt auf die **offizielle Website des Herstellers selbst**, nie auf FMB, einen Händler oder Vertrieb.
+3. **Herstellerlink:** „**Zur Hersteller Website der Marke:**“ (fett), dahinter der Herstellername in GROSSBUCHSTABEN, verlinkt auf die **offizielle Website des Herstellers selbst**, nie auf FMB, einen Händler oder Vertrieb. Gibt es keine erreichbare offizielle Website (z. B. Domain geparkt), die Zeile weglassen und den Nutzer darauf hinweisen.
 
 Beispiel HARMON:
 
@@ -274,5 +275,7 @@ Bitte trage im Shopware-Backend von fmb-direkt.de folgende Daten beim Hersteller
 
 7. Melde mir zum Schluss kurz, was eingetragen wurde und ob alles gespeichert ist.
 ````
+
+Zeigt die FMB-Herstellerseite kein Logo, Schritt 6 weglassen und den Nutzer darauf hinweisen.
 
 Danach kann diese Sitzung die öffentliche Herstellerseite `https://www.fmb-direkt.de/<hersteller>/` aufrufen und prüfen, ob Text, Links und Alt-Text korrekt erscheinen.

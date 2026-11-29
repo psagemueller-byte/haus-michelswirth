@@ -3,6 +3,27 @@
 Verlauf, damit sich neue Texte in Einstieg, Satzbau und Schluss unterscheiden.
 Pro Hersteller ein Eintrag, neueste oben.
 
+## JOHN PACKER (2026-11-29)
+- Typ: Instrumente und Zubehör (Euphonien, Tenorhörner, Althörner, Koffer, Ventilführungen)
+- Einstieg über: Herkunft/Anfänge („Aus einer kleinen Holzbläser-Werkstatt im englischen Taunton …“)
+- Schlusssatz: „Ein Pro-Koffer und Ventilführungen für das Euphonium runden das Angebot ab.“
+- Meta-Titel: „▷ JOHN PACKER Euphonien & Tenorhörner kaufen“
+- Meta-Description: „lll➤ JOHN PACKER Euphonien in großer Auswahl ➜ Euphonium ✔️ Tenorhorn ✔️ Eb-Althorn ✔️ Sterling-Serie ✔️ Koffer & Zubehör ✔️ Jetzt informieren ✚ bestellen!“
+
+## JOHANN ANDRÉ (2026-11-29)
+- Typ: Musikverlag (Noten: Baermann Klarinettenschule op. 63)
+- Einstieg über: Geschichte/Gründungsjahr („Seit 1774 verlegt das Haus …“)
+- Schlusssatz: „… Material für den systematischen Klarinettenunterricht.“
+- Meta-Titel: „▷ JOHANN ANDRÉ Noten für Klarinette kaufen“
+- Meta-Description: „lll➤ JOHANN ANDRÉ Noten aus Offenbach ➜ Baermann Klarinettenschule op. 63 ✔️ Theoretischer Teil ✔️ Etüdenheft ✔️ Jetzt entdecken ✚ bestellen!“
+
+## JO RAL (2026-11-29)
+- Typ: Zubehör (Aluminium-Dämpfer, Dämpferhalter, Brass Visualizer)
+- Einstieg über: Material („Handgedrücktes Aluminium bildet die Basis …“)
+- Schlusssatz: „Dämpferhalter und der Brass Visualizer ergänzen das Programm.“
+- Meta-Titel: „▷ JO RAL Dämpfer für Blechblasinstrumente kaufen“
+- Meta-Description: „lll➤ JO RAL Aluminium-Dämpfer made in USA ➜ Trompete ✔️ Piccolotrompete ✔️ Flügelhorn ✔️ Posaune ✔️ Bassposaune ✔️ Waldhorn ✔️ Jetzt entdecken ✚ bestellen!“
+
 ## JAZZLAB (2026-11-29)
 - Typ: Zubehör (Tragesysteme saXholder, ClarinetHolder, FagottHolder)
 - Einstieg über: Problem des Spielers (Gewicht im Nacken)
