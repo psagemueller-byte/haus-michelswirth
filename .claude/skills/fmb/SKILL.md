@@ -232,7 +232,9 @@ Name und Datei bleiben unverändert. Findet sich keine passende Datei, den Nutze
 
 Damit der Nutzer den Text direkt einfügen kann, den Beschreibungs-Block zusätzlich als fertiges HTML in einem Codeblock ausgeben. Aufbau wie im Shop: `<h2>…</h2><p>…</p><h3>…</h3><ul>…</ul><p><strong>Zur Hersteller Website der Marke: </strong><a …>…</a></p>`, Markenname im Fließtext bei der ersten Nennung in `<b>`. Er fügt ihn im Editor über die Quellcode-Ansicht (`</>`) ein und speichert.
 
-> Eingetragen wird über **Claude im Chrome-Plugin** des Nutzers (Abschnitt 10). Diese Skill-Sitzung hat keinen Zugriff auf das Backend.
+> **Zwei Modi, je nach Umgebung:**
+> - **Automatisch (bevorzugt):** Sind in der Sitzung die Browser-Tools von Claude in Chrome verfügbar (`mcp__claude-in-chrome__*`, ggf. per ToolSearch laden bzw. `enable__mcp__claude-in-chrome` aufrufen), führt diese Sitzung die Schritte aus Abschnitt 10 **selbst** im Chrome des Nutzers aus, in dem er bei Shopware angemeldet ist. Ablauf: Text erstellen → dem Nutzer kurz zeigen → nach seinem „ok“ eintragen, Schritt 4b prüfen, speichern, Logo-Alt-Text setzen → öffentliche Herstellerseite prüfen und Ergebnis melden. Sagt der Nutzer ausdrücklich, dass ohne Rückfrage gespeichert werden soll, entfällt das „ok“.
+> - **Übergabe:** Ohne Browser-Tools (z. B. Cloud-Sitzung) den fertigen Auftrag aus Abschnitt 10 ausgeben, den der Nutzer ins Chrome-Plugin kopiert.
 
 Grundsätze:
 - Zugangsdaten stehen nie im Skill oder im Chat.
@@ -241,7 +243,7 @@ Grundsätze:
 
 ## 10. Auftrag für das Chrome-Plugin
 
-Der Nutzer trägt die Texte mit **Claude im Chrome-Plugin** in Shopware ein. Nach jedem Herstellertext einen fertigen Auftrag in **einem** Codeblock ausgeben, den der Nutzer unverändert ins Plugin kopiert. Er enthält alle Inhalte, damit das Plugin nichts selbst formulieren muss.
+Im automatischen Modus sind das die Arbeitsschritte dieser Sitzung. Im Übergabe-Modus trägt der Nutzer die Texte mit **Claude im Chrome-Plugin** in Shopware ein; dann nach jedem Herstellertext einen fertigen Auftrag in **einem** Codeblock ausgeben, den der Nutzer unverändert ins Plugin kopiert. Er enthält alle Inhalte, damit das Plugin nichts selbst formulieren muss.
 
 Vorlage (Platzhalter ersetzen, Rest wörtlich übernehmen):
 
